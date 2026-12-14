@@ -43,3 +43,9 @@
 - [ ] 次回：ポララミン本文・全剤形照合、年齢条件と上限区分の実装案・計算テスト。髄膜炎の未確認事項は別レビューで継続。
 
 出典（2026-12-14閲覧）：[アリメジン](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00055072)、[タベジール](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530113_4419008Q1157_3_04)、[アレルギン](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054833)、[ポララミン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400186_4419002Q1095_2_04)、[ペリアクチン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_4419005Q1072_2_05)。
+
+### 2026-12-14 実装差分（レビューのみ）
+- 5剤の既存用量・上限を維持し、成人通常量由来の暫定上限と注記。国内承認最大量・海外上限未確認。
+- dl/d-クロルフェニラミン・シプロヘプタジンは ageMinMonths=1。月齢0の保守的除外案であり、低出生体重児は別途確認。
+- doseAmounts に applicable の再確認を追加（ドキシサイクリン例外維持）。クレマスチン換算注記追加、参考書原本未確認。
+- 構文検査・対象5剤の算術および年齢境界 19 件合格。全薬剤回帰・実機・全剤形原典照合未実施。医師確認前に公開不可。
