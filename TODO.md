@@ -58,3 +58,12 @@
 - 今回は記録のみ。臨床データ・計算コード変更なし、構文・計算再テスト・実機未実施。
 
 出典（2026-12-15閲覧）：[PMDAシロップ本文](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400186_4419002Q1095_2_04)、[PMDA散・錠製品ページ](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4419002B1033_2?user=1)、[散・錠本文](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400186_4419002B1033_2_05)、[DS本文](https://www.kegg.jp/medicus-bin/japic_med_product?id=00056358)、[JAPIC製品検索](https://iyakusearch.japic.or.jp/package_insert/result?medical=%E3%83%9D%E3%83%A9%E3%83%A9%E3%83%9F%E3%83%B3)。
+
+### 2026-12-15 追加5剤レビュー（医師確認前）
+- ヒドロキシジン：PMDA 2026年6月版の散・シロップ用量節を確認。散1gはパモ酸塩170.4mg（塩酸塩100mg相当）。皮膚科成人通常量85–128mg/日（パモ酸塩）、適宜増減あり。既存1.5mg/kg/日・128mg上限の根拠と塩換算は未確認。錠25mgは別製品アタラックス（塩酸塩）であり、Pの剤形一覧から分離する修正候補。禁忌は関連成分への過敏症、ポルフィリン症、妊娠。小児年齢・海外上限・全剤形本文未確認。換算誤りを避けるため医師確認まで自動換算の扱いを再検討。
+- メキタジン：2026年4月版細粒の6mg/gと既存禁忌を確認。既存用量維持。絶対上限・全製剤販売状況は未確認。
+- オキサトミド：サワイDS本文で20mg/g、0.5mg/kg/回×2、最高0.75mg/kg/回を確認。既存通常量と一致。60mg/日は成人参考上限のまま。VTRSシロップの2026年3月版掲載を確認、本文・販売状況は未確認。
+- アゼラスチン、エピナスチン：既存の小児承認用量なしという登録を確認したのみ。今回の新規原典照合なし。
+- 次回：ヒドロキシジン全剤形の成分換算と小児根拠を確認し、レビュー版で修正。残り2剤の原典照合も継続。今回は記録のみ、コード・用量変更なし、構文・計算・実機テスト未実施。
+
+出典：[PMDA アタラックス-P散](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_1179019B1037_3_04)、[Pシロップ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_1179019Q1030_3_04)、[Pカプセル・DS](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/1179019M1046_3?user=1)、[アタラックス錠](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/1179005F1053_3?user=1)、[ゼスラン細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_4413004C2022_2_13)、[オキサトミドDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_4490005R1448_1_04)、[VTRSシロップ](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4490005Q1051_1?user=1)。
