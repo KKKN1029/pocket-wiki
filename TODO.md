@@ -81,3 +81,9 @@
 - [ ] 次回：ヒドロキシジン塩換算、メキタジン全剤形、オキサトミド最高用量表示。医師確認前にmainへ反映しない。
 
 出典：[PMDA アレジオン錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/650168_4490014F1025_1_13)（2026-12-15閲覧）。
+
+### 2026-12-15 メキタジン剤形レビュー
+- [x] ゼスラン3剤形のPMDA 2026年4月第2版の組成・禁忌を確認。重複DS表記を除き、細粒6mg/g、シロップ0.3mg/mL、錠3mgに整理。錠への小児用量適用を承認する変更ではない。コミット 3a4a486e6c0ddf1800c4f3eebf9eed654f396a9a。
+- [x] 細粒の適応別用量0.06/0.12mg/kg/回×2と既存値の一致を確認。既存上限6/12mg/日・計算コードは変更なし。対象JSON解析・小児用量同一性・独立換算6件合格。
+- [ ] 錠の小児適用、1歳未満の扱い、国内絶対上限、海外上限、販売状況、全体JS・実計算関数・実機未確認。医師確認前にmainへ反映しない。
+- 出典：[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_4413004C2022_2_13)、[シロップ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_4413004Q1058_1_07)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_4413004F1251_1_06)。
