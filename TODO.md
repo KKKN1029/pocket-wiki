@@ -67,3 +67,9 @@
 - 次回：ヒドロキシジン全剤形の成分換算と小児根拠を確認し、レビュー版で修正。残り2剤の原典照合も継続。今回は記録のみ、コード・用量変更なし、構文・計算・実機テスト未実施。
 
 出典：[PMDA アタラックス-P散](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_1179019B1037_3_04)、[Pシロップ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_1179019Q1030_3_04)、[Pカプセル・DS](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/1179019M1046_3?user=1)、[アタラックス錠](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/1179005F1053_3?user=1)、[ゼスラン細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_4413004C2022_2_13)、[オキサトミドDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_4490005R1448_1_04)、[VTRSシロップ](https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/4490005Q1051_1?user=1)。
+
+### 2026-12-15 オキサトミド実装差分（医師確認前）
+- [x] 小児用量の対象表示をDSからDS・シロップへ拡張。通常量・暫定成人上限・計算ロジックは変更なし。コミット 218a1a1c566eed1e6c1af8186befe59bc90cc92d。
+- [x] [JAPIC掲載電子添文 第4版 2024年7月](https://pins.japic.or.jp/pdf/newPINS/00070342.pdf) 第2・3・4・6・9.7・14節確認。2mg/mL、通常0.5mg/kg/回、最高0.75mg/kg/回、分2。PMDA製品ページは2026年3月31日版掲載、最新版本文は未確認。
+- [x] 対象JSON解析・独立算術チェック（5、10、20、40、60、70kg）合格。アプリ全体構文・実計算関数・実機は未検証。
+- [ ] 次回：最新版本文確認、最高用量の独立表示と製剤換算、残り4剤の原典照合。医師確認前にmainへ反映しない。
