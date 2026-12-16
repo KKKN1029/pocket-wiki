@@ -156,3 +156,12 @@
 - [x] 点鼻トーワの2022年1月販売中止告知を確認し候補除外。旧製剤禁忌を追記。[メーカー](https://med.towayakuhin.co.jp/medical/product/fileloader.php?id=73682&t=4)
 - [x] JS構文2本、実関数で固定用量の誤換算なし12件、bundle外同一。コード b2099b0ea1f7200d1219ca6c2b171afec91dee65。
 - [ ] 現行点鼻製品の原典用量、全製品供給状況、旧剤形の販売終了日、実機・全体回帰未確認。点鼻既存用量は維持。次回は点鼻原典と抗アレルギー全体回帰。main未公開、髄膜炎保留。
+
+### 2026-12-17 点鼻5剤レビュー
+- [x] ザジテン0.05mg/噴霧、分4、全小児試験なし、眠気を明記。[PMDA 2024年7月](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480866_1329705Q1298_2_06)
+- [x] リボスチン0.025mg/噴霧、各鼻腔2噴霧分4、禁忌・振とう・腎機能注意。[PMDA 2020年5月](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530263_1329708Q1038_2_03) 経過措置2027年3月31日までとの[厚労省2026年10月一覧](https://www.mhlw.go.jp/topics/2026/04/dl/tp20261014-01_05.pdf)を追記。
+- [x] アラミスト120噴霧追加、2歳未満禁忌の誤記訂正、成人用量行追加（15歳境界はアプリ方針）、実際の禁忌追記。[PMDA 2025年10月](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_1329711Q1021_1_13)
+- [x] ナゾネックス3〜11歳100μg/日、12歳以上200μg/日を維持、成人行分離、禁忌追記。[PMDA 2025年11月](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/181615_1329710Q1027_2_06)
+- [x] クロモグリク酸点鼻：杏林2.6mg/噴霧・分6・緩解後減量を確認。[2023年12月電子添文](https://clinicalsup.jp/jpoc/DrugInfoPdf/00067305.pdf) 現行供給未確認につき商品追加なし。
+- [x] JS構文2本、実関数39行の年齢境界・固定用量誤換算なし、bundle外不変・他薬剤同一。コード 09efe9d084e92b2c80a35e8bb5bfd6a62c69a873。
+- [ ] ザジテン禁忌節、全製品供給状況、実機・全体回帰未確認。点鼻の噴霧数自動換算は未実装。次回フルナーゼ等残り点鼻・点眼と全体回帰。main未公開、髄膜炎保留。
