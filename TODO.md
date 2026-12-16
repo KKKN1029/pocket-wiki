@@ -109,3 +109,14 @@
 - [x] エピナスチン：既照合の成人通常量を絶対上限と区別する注記。
 - [x] JS構文2本、既存用量実関数回帰1698件、対象関数24件合格。コード cb6220355ba8c004f273b99f7a8f5ab7bc29a558。
 - [ ] 実機・全剤形販売状況、オキサトミド最新シロップ本文、ヒドロキシジン小児塩基準、海外上限・参考書原本未確認。医師確認前にmainへ反映しない。次回は残り抗アレルギー薬を確認。髄膜炎保留。
+
+### 頻用抗アレルギー薬5剤（2026-12-16、レビューのみ）
+- [x] ザイザル：年齢別通常量・成人最高10mg/日・DS 5mg/gと用時溶解・禁忌を再確認。数値変更なし。[DS電子添文](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068581)
+- [x] アレグラ：先発DSと錠の用量を維持、15歳以上を独立表示、DS用時懸濁と成分過敏症禁忌を追記。先発OD60mgを処方候補から除外。[錠](https://www.kegg.jp/medicus-bin/japic_med_product?id=00070823)、[DS厚労省](https://shinryohoshu.mhlw.go.jp/shinryohoshu/yakuzaiMenu/doYakuzaiInfoKobetsu%264490023R2035)、[販売中止案内](https://pro.campus.sanofi/dam/jcr%3A3e17659d-0f79-4ec3-b0be-c2de044963e9/allegra_od60.pdf)（2021年12月販売中止予定、2022年3月経過措置満了予定）。DS電子添文2024年5月版の取得テキストを確認、画像再取得はメンテナンスで不可。後発品の剤形別承認年齢・現行販売状況は未網羅。
+- [x] アレロック：2〜6歳は顆粒のみ、錠・OD錠は7歳以上に制限。通常量維持、15歳以上独立表示。[錠](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047452)、[顆粒](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059790)。
+- [x] クラリチン：国内承認は年齢別（体重別ではない）、15歳以上独立表示、通常量維持。レディタブは2026年9月14日販売中止告知あり、実際の終了日未確認なので削除保留。[錠](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050410)、[中止告知](https://med.shionogi.co.jp/news/package/2026/260914_pdf0.html)。
+- [x] デザレックス：12歳以上の5mg/日維持、15歳以上独立表示、錠の年齢制限とロラタジン過敏症禁忌追加。[第6版の禁忌](https://www.kyorin-pharm.co.jp/prodinfo/faq/details/003111/)。
+- [x] 5剤の数値・分割を維持。ザイザル成人以外は通常量と絶対上限を区別し、未知の上限を設定しない。CSS・JS・HTML構造は完全不変（bundle内5剤のみ変更）。コード 722db8cdd4bcd0a4aacd0665d532b8ba5696f6e3。
+- [x] JS構文2本、JSON解析、薬剤ID重複なし、その他薬剤・疾患同一性、17年齢境界で実関数の用量54ケース、剤形・表示54ケース合格。
+- [ ] iPhone実機、全後発品販売状況、海外上限、レディタブの販売終了時期、アレグラDS最新版原本画像の再取得は未確認。医師確認前にmainへ反映しない。
+- [ ] 次回：ルパタジン、ビラスチン、ベポタスチン、エバスチン、セチリジンの既照合状況を確認し、未完了部分を優先。髄膜炎は再開指示まで保留。
