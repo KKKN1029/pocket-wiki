@@ -43,3 +43,9 @@
 - [ ] ABPC・CTX・CTRX・VCMの適応別絶対上限、全規格・禁忌、VCM TDM方針を照合。未確認行の自動計算は保留。
 - [ ] セットの用量計算（適応限定、上限、年齢、分割）を実装し算術テスト・実機テスト。現在セットは固定の参考表示のみ。
 - [ ] 医師レビュー後に公開版へ反映。
+
+## 2026-12-16 ACV追加（レビューのみ）
+- [x] 静注ACV 250mg/Vを内服とは別IDで登録し、髄膜炎カードにHSV疑い時の追加薬として4区分を表示。commit 8633ce4598e0fa369e02814e063f475b6cdba407。
+- [x] PMDA 2026年2月第3版と2017 GL CQ8-2-2の用量・禁忌・上限を照合。JSON・ID重複・JS構文2本検査済み。
+- [ ] 2026年版GL本文未確認。早産・出生体重・日齢・腎機能・成人移行・投与期間を再照合。自動計算は保留し、実計算・実機未検証。医師確認前にmainへ反映しない。
+- 出典：[PMDA](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_6250401F1155_W_14)、[2017 GL](https://www.neurology-jp.org/guidelinem/hse/herpes_simplex_2017.pdf)。
