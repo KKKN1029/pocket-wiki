@@ -165,3 +165,12 @@
 - [x] クロモグリク酸点鼻：杏林2.6mg/噴霧・分6・緩解後減量を確認。[2023年12月電子添文](https://clinicalsup.jp/jpoc/DrugInfoPdf/00067305.pdf) 現行供給未確認につき商品追加なし。
 - [x] JS構文2本、実関数39行の年齢境界・固定用量誤換算なし、bundle外不変・他薬剤同一。コード 09efe9d084e92b2c80a35e8bb5bfd6a62c69a873。
 - [ ] ザジテン禁忌節、全製品供給状況、実機・全体回帰未確認。点鼻の噴霧数自動換算は未実装。次回フルナーゼ等残り点鼻・点眼と全体回帰。main未公開、髄膜炎保留。
+
+### 2026-12-17 点眼4剤・点鼻1剤（医師確認前）
+- [x] アレジオン・LX：0.05%分4と0.1%分2を別の用量行に分離。12歳未満の試験未実施を禁忌と誤認するLXの年齢制限を除去し、必要性判断・副作用注意を明記。[0.05%](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300237_1319762Q1028_1_12) [LX](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300237_1319762Q2024_1_03) [メーカーFAQ](https://www.santen.co.jp/medical-channel/di/faq/DK003_faq.html)
+- [x] パタノール：用量維持、低出生体重児・新生児・乳児の試験なし、成分過敏症禁忌を追記。[JAPIC](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052232)
+- [x] ザジテン点眼：用量維持、ケトチフェン0.5mg/mL（フマル酸塩0.69mg/mL）、禁忌・眠気を追記。[製造元電子添文](https://www.pro.novartis.com/sites/onecms_emeaspare5_com/files/2024-08/pi_zed_202212.pdf)
+- [x] リボスチン点眼：用量維持、遊離塩基0.25mg/mLと塩酸塩0.27mg/mL、禁忌、幼児以下の試験なし、振とうを明記。[PMDA](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300237_1319746Q1029_3_02) 2024年3月掲載版の差分は未確認。
+- [x] フルチカゾンプロピオン酸点鼻：先発フルナーゼ全規格は2026年3月31日薬価削除につき除外。杏林25μg小児用（両鼻腔100μg/日、最大200μg/日）とDSP 50μg成人用（200μg/日、最大400μg/日）を区別。5歳未満試験なし、15歳境界はアプリの成人区分。禁忌と成長観察、CYP3A4阻害注意を追記。[GSK通知](https://gskpro.com/content/dam/global/hcpportal/ja_JP/documents/news/PM-JP-COP-LTR-250005.pdf) [杏林小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480209_1329707Q2099_1_06) [DSP成人用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480115_1329707Q3257_1_01) [杏林供給](https://drugshortage.jp/drug/detail.php?drugid=417986)
+- [x] JS構文2本、対象実関数の年齢・固定量・頻度・点眼/噴霧誤換算・表示・上限算術296件、他159剤の実関数差分回帰2344件合格。bundle外のHTML/CSS/JS、疾患その他データ完全同一。医師確認前のためmainは未変更。
+- [ ] 実機、全後発品供給・販売状況、ザジテン点眼の小児年齢別安全性、リボスチン最新版差分は未確認。次回：エリックス、ケタス、アレギサール等の未照合点眼薬とリノコート等の点鼻薬、アレジオン眼瞼クリームの追加要否。髄膜炎は保留。
