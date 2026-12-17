@@ -174,3 +174,9 @@
 - [x] フルチカゾンプロピオン酸点鼻：先発フルナーゼ全規格は2026年3月31日薬価削除につき除外。杏林25μg小児用（両鼻腔100μg/日、最大200μg/日）とDSP 50μg成人用（200μg/日、最大400μg/日）を区別。5歳未満試験なし、15歳境界はアプリの成人区分。禁忌と成長観察、CYP3A4阻害注意を追記。[GSK通知](https://gskpro.com/content/dam/global/hcpportal/ja_JP/documents/news/PM-JP-COP-LTR-250005.pdf) [杏林小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480209_1329707Q2099_1_06) [DSP成人用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480115_1329707Q3257_1_01) [杏林供給](https://drugshortage.jp/drug/detail.php?drugid=417986)
 - [x] JS構文2本、対象実関数の年齢・固定量・頻度・点眼/噴霧誤換算・表示・上限算術296件、他159剤の実関数差分回帰2344件合格。bundle外のHTML/CSS/JS、疾患その他データ完全同一。医師確認前のためmainは未変更。
 - [ ] 実機、全後発品供給・販売状況、ザジテン点眼の小児年齢別安全性、リボスチン最新版差分は未確認。次回：エリックス、ケタス、アレギサール等の未照合点眼薬とリノコート等の点鼻薬、アレジオン眼瞼クリームの追加要否。髄膜炎は保留。
+
+### 2026-12-17 ペミロラスト点眼レビュー
+- [x] ペミラストン0.1%（1mg/mL）、1回1滴分2、朝夕、低出生体重児・新生児・乳児の試験なしを反映。独立した禁忌節・絶対上限記載なし。[PMDA 2023年3月](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530258_1319735Q1063_2_07)
+- [x] アレギサール経過措置2027年3月31日を追記。[厚労省2026年12月4日](https://www.mhlw.go.jp/topics/2026/04/dl/tp20261204-01_05.pdf)
+- [x] JS構文2本、実関数の固定用量・頻度・誤換算なし28ケース、他薬剤・bundle外同一。コード 673f94e6958fb457a2fcf33612c4ab3178f902d4。
+- [ ] 商品別供給・他製品原典・実機未確認。次はケタス等。main未公開、髄膜炎保留。
