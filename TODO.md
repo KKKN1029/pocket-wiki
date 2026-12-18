@@ -244,3 +244,11 @@
 - [x] JS構文2本、実関数127チェック（用量、体重・年齢境界、剤形混同防止、分割表示、旧行停止、主要薬回帰、他データ同一性）合格。コード 9af3b39ce14cc717e94c70994d842e079759033b。
 - [ ] 小児絶対上限・海外上限、供給状況の一次資料、全薬剤回帰、iPhone実機未確認。L製剤の包装換算は必要時に再検討。次は頻用抗菌薬。main未公開、髄膜炎保留。
 - 原典：[ケフレックス細粒200](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002R2032_2_01)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002M2183_3_03)、[ラリキシンDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6132002R1168_2_05)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6132002F1080_2_06)、[L小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002E1034_3_02)、[L500mg包](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002E2030_3_04)。
+
+### 2026-12-18 ST合剤（バクタ／バクトラミン・医師確認前）
+- [x] バクタ内服2026年6月第7版・バクトラミン内服第6版を照合。既存小児各適応の用量・上限は維持し、小児一般感染症の海外PCH参考上限およびPCP予防のNIH参考上限を国内承認絶対上限と区別。15歳以上の一般感染症・PCP治療・予防の承認成人量を別行に登録。15歳境界・2か月未満計算対象外はアプリ方針。
+- [x] TMPを計算基準として、SMX＋TMP有効成分の総量をg/日及び分割量で表示。TMP mg/日・回を併記し、配合顆粒の製剤重量、錠・ミニ錠の数量と明確に区別。20kg小児一般感染症の例：成分合計0.96g/日、TMP160mg/日、顆粒2g/日。
+- [x] バクトラミン注2026年6月第4版14.1・6節で希釈液は5%ブドウ糖液または生食、1アンプルあたり125mL（輸液制限75mL）、投与1〜2時間を確認。既存の誤った生食不可・根拠不明確な最大濃度1mg/mLの記載を除去。希釈後使用期限を明記。静注用量の自動計算は保留。
+- [x] JS構文2本、実関数114チェック（既存小児数値、年齢境界、成人量、内服製剤換算、成分・製剤量区別、他薬剤表示回帰、他データ同一性）合格。コード 362f738bdf9085432f2237c7e206242d84076ea1。
+- [ ] 実機、全薬剤回帰、供給状況、静注用量・特殊条件の自動計算は未確認/保留。main未公開、髄膜炎保留。
+- 原典：[バクタ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_6290100D1088_2_09)、[バクトラミン内服](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/431010_6290100D1096_2_08)、[バクトラミン注](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/431010_6419500A1020_3_06)、[PCH](https://www.health.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Trimethoprim-Sulphamethoxazole.pdf)、[NIH](https://clinicalinfo.hiv.gov/en/guidelines/pediatric-opportunistic-infection/pneumocystis-jirovecii-pneumonia)。
