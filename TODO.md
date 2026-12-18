@@ -299,3 +299,11 @@
 - [x] 実関数・構文・他薬剤データ同一性 73チェック合格。コード 42432ae35814c28d4251745e42c64f27edc86c2f。
 - [ ] 特殊感染症・予防・調剤可否、供給、実機未確認。main未変更。
 - 原典：[PMDA](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152004F1074_3_04)、[DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fad03768-f1d2-459f-965e-0ec29f189f1f)、[CDC](https://www.cdc.gov/other-spotted-fever/hcp/clinical-care/index.html)、[日本小児科学会](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
+
+### 2026-12-18 頻用気管支拡張薬3剤（医師確認前）
+- [x] ベネトリン0.5%：小児0.1〜0.3mL/回（サルブタモール0.5〜1.5mg）、成人0.3〜0.5mL/回。サルタノール100μg：小児1吸入、成人2吸入、通常3時間以上あけ1日4回まで。吸入液と定量吸入器を分離。
+- [x] メプチン0.01%：小児0.1〜0.3mL/回（10〜30μg）、成人0.3〜0.5mL/回。エアー・スイング10μgは小児1吸入/回・成人2吸入/回、キッドエアー5μgは小児2吸入/回・成人4吸入/回。定量製剤は1日4回まで、液剤と混同しない。乳児の臨床試験なしを踏まえ1歳未満の固定量表示は見合わせる（アプリ方針）。
+- [x] ホクナリンテープ：生後6か月〜3歳未満0.5mg、3〜9歳未満1mg、9歳以上2mg、1日1回1枚。成人区分独立、急性発作・ICS代替不可、貼付部位など注意追記。全3剤15歳成人区分はアプリ方針。体重換算不要の固定量は不要な計算警告を抑止。
+- [x] 実関数・構文・他薬剤データ同一性 63チェック合格。コード 32615f1211b318e46e2eede3f4cb8e11374f43b7。
+- [ ] 急性増悪の院内反復吸入・希釈プロトコル、全製品供給状況、実機は保留。main未変更。
+- 原典：[ベネトリン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_2254700G2034_1_08)、[サルタノール](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_2254700G4037_1_12)、[メプチン液](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G1032_1_12)、[メプチンエアー](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G9033_1_09)、[キッド](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G8037_1_09)、[スイング](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704Y1020_1_05)、[ホクナリン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/671450_2259707S1020_7_02)。
