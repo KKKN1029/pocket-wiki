@@ -324,3 +324,8 @@
 - [x] 実関数・構文・他薬剤同一性 20チェック合格。コード 6d9d03a406e5b0ea47028b18232ee1dc287b859b。
 - [ ] クループ生後6か月未満、GINA短期1歳未満・12歳以上は個別評価（アプリの自動計算範囲外）。その他適応・静注・実機・供給確認は保留。main未変更。
 - 原典：[デカドロン錠](https://www.pmda.go.jp/PmdaSearch/bookSearch/01/14987376554524)、[日新エリキシル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530113_2454002S1157_1_08)、[AMR第4版](https://amr.jihs.go.jp/pdf/MAS4_digest_2.pdf)、[AHS 2024](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/clp-prov-ed-croup-peds-hcs-325-01.pdf)、[国内喘息2023](https://www.jstage.jst.go.jp/article/arerugi/72/4/72_323/_pdf/-char/ja)、[GINA2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)、[Endotext等価量](https://www.ncbi.nlm.nih.gov/books/NBK279156/table/adrenal_glucocorticoid-therapy-and-adrenal-suppression.T./)。
+
+### 2026-12-19 薬剤分類の統合・リンデロン内服（医師確認前）
+- [x] 処方薬・投与経路別で6分類を2グループに統合。各3見出しを独立して開閉、検索時に該当項目を展開。既存の消化器薬は別枠。17件と51件の重複・漏れを確認。
+- [x] リンデロン経口は国内喘息総説2023表2から0.05〜0.1mg/kg/日 分1〜2、上限はPSL60mg/日からEndotextで換算した参考値7.2mg/日。散・シロップを換算、シロップの小児通常量範囲を外れる場合は液量表示保留、坐剤を除外。出典は薬剤欄に記載。
+- [ ] 実機確認、医師レビュー、本番反映は未実施。コード bc296035b85eb0a72b9493ca8011553d4630fad5
