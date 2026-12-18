@@ -237,3 +237,10 @@
 - [x] JS構文2本、実関数75チェック（小児数値差分、年齢・表示・分割・剤形、その他データ同一性）合格。HTML/CSS/JS本体不変。コード 0fa3785ad32fb36d10bbedc4f7b3d28d6ddca3f0。
 - [ ] クラリシッド全剤形・供給状況、全相互作用の登録、全体回帰、iPhone実機未確認。専門適応の詳細は後続必要時にレビュー。main未公開、髄膜炎保留。次は頻用抗菌薬の残項目を優先。
 - 原典：[PMDA クラリス小児用錠・DS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400059_6149003F1031_1_39)、[PMDA 成人錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400059_6149003F2038_1_38)、[クラリシッド小児用錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530213_6149003F1023_3_06)。
+
+### 2026-12-18 ケフレックス／ラリキシン（医師確認前）
+- [x] ケフレックスシロップ用細粒200の2026年10月第1版、ラリキシンDS10%・20%、ケフレックスカプセル250mg、ラリキシン錠250mg、L-ケフレックス小児用・500mg顆粒の原文を照合。小児細粒/DSの通常25〜50・重症50〜100mg/kg/日、分4、既存成人重症用量由来暫定2,000mg/日を維持。小児の独立した承認絶対上限とは区別。20kg以上の小児・成人の錠/カプセル通常1,000mg/日、重症2,000mg/日、分4を別行に追加。L小児用は分2を維持、500mg包の成人・20kg以上の用量は注記のみ。
+- [x] 従来の計算停止を剤形区分が明示された行だけ解除。通常細粒/DSは濃度別のg換算、通常錠・カプセルは20kg以上で整数個の換算、L製剤は日量・分割のみ（原則SP包装のままのため包・g換算保留）。旧混在行は引き続き自動計算不可。15歳はアプリ方針、月齢0は個別判断として計算保留。禁忌・腎障害・L製剤の服薬注意を追記。
+- [x] JS構文2本、実関数127チェック（用量、体重・年齢境界、剤形混同防止、分割表示、旧行停止、主要薬回帰、他データ同一性）合格。コード 9af3b39ce14cc717e94c70994d842e079759033b。
+- [ ] 小児絶対上限・海外上限、供給状況の一次資料、全薬剤回帰、iPhone実機未確認。L製剤の包装換算は必要時に再検討。次は頻用抗菌薬。main未公開、髄膜炎保留。
+- 原典：[ケフレックス細粒200](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002R2032_2_01)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002M2183_3_03)、[ラリキシンDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6132002R1168_2_05)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6132002F1080_2_06)、[L小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002E1034_3_02)、[L500mg包](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132002E2030_3_04)。
