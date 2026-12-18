@@ -208,3 +208,9 @@
 - [x] JS構文2本・対象実関数36チェック（14歳/15歳の境界、上限、細粒g・錠数・年齢未入力）合格。他データ・bundle外は未変更。コード b921ded250a43fa4a1be082bb302df83b413d66d。
 - [ ] 年齢未入力時の自動換算は保留。最新版本文の改訂日表示差、カプセル供給、百日咳国内指針、全体回帰・実機未確認。次はセフポドキシム等の非髄膜炎抗菌薬の残りの項目を進める。髄膜炎保留、main未公開。
 - 原典：[小児用細粒（PMDA）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6149004C1030_3_04)、[小児用カプセル（PMDA）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6149004M1027_3_04)、[成人錠（PMDA）](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6149004F1028_3_03)。
+
+### 2026-12-18 バナン（医師確認前）
+- [x] 通常分2・分3と重症分3を独立表示し、製造元IFの成人用量由来上限200/400mg/日を適用。小児DSと15歳以上の成人錠を分離。禁忌・出典追加。コード def972e4b678459dc22adab4bfaa6c237d6b2299。
+- [x] JS構文2本、実関数の用量・剤形・年齢未入力 20件合格。
+- [ ] 実機・全体回帰・海外上限・新生児等の詳細は未確認。次はメイアクト、フロモックス。main未公開、髄膜炎保留。
+- [PMDA DS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/430574_6132011R1078_1_10)、[製造元IF](https://pins.japic.or.jp/pdf/medical_interview/IF00004498.pdf)。
