@@ -315,3 +315,12 @@
 - [x] 実関数・構文・他薬剤同一性 35チェック合格。コード 695ae9e86518c7227b7d7041a3b06c5dcfb78225。
 - [ ] 他疾患（腎疾患等）・長期漸減・静注用量・供給・実機は未確認/保留。main未変更。
 - 原典：[プレドニン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_2456001F1310_4_07)、[散1%・錠5mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400061_2456001F1353_2_12)、[錠1mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_2456001F1345_2_30)、[錠2.5mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_2456001F1361_2_15)、[JPGL2020](https://www.sciencedirect.com/science/article/pii/S1323893020300174)、[2023総説](https://www.jstage.jst.go.jp/article/arerugi/72/4/72_323/_pdf/-char/ja)、[GINA2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)。
+
+
+### 2026-12-18 デキサメタゾン経口（デカドロン・医師確認前）
+- [x] 国内AMR手引き第4版のクループ0.15〜0.6mg/kg/回 単回を追加。上限10mg/回は海外AHS参考値であり国内承認上限とは区別。
+- [x] 国内小児喘息急性期治療2023表2の0.05〜0.1mg/kg/日 分1〜2、PSL換算上限60mg/日からDEX9mg/日の参考換算。GINA2026の代替短期療法0.3〜0.6mg/kg/日 分1、最大12mg/日、1〜2日を別行へ。重複使用不可。旧適応不明な汎用量を除外。
+- [x] 日新エリキシル0.01%（0.1mg/mL、エタノール5w/v%）は国内喘息かつ4mg/日以下のみ算術液量表示、高用量クループ・GINAは液量自動換算なし。錠0.5/4mgは固定量で分割候補すべて整数の場合のみ表示。レナデックスは多発性骨髄腫適応のため一般小児処方から除外。成人一般量0.5〜8mg/日は絶対上限と区別。
+- [x] 実関数・構文・他薬剤同一性 20チェック合格。コード 6d9d03a406e5b0ea47028b18232ee1dc287b859b。
+- [ ] クループ生後6か月未満、GINA短期1歳未満・12歳以上は個別評価（アプリの自動計算範囲外）。その他適応・静注・実機・供給確認は保留。main未変更。
+- 原典：[デカドロン錠](https://www.pmda.go.jp/PmdaSearch/bookSearch/01/14987376554524)、[日新エリキシル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530113_2454002S1157_1_08)、[AMR第4版](https://amr.jihs.go.jp/pdf/MAS4_digest_2.pdf)、[AHS 2024](https://publicshare.albertahealthservices.ca/teams/policydocuments/1/clp-prov-ed-croup-peds-hcs-325-01.pdf)、[国内喘息2023](https://www.jstage.jst.go.jp/article/arerugi/72/4/72_323/_pdf/-char/ja)、[GINA2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)、[Endotext等価量](https://www.ncbi.nlm.nih.gov/books/NBK279156/table/adrenal_glucocorticoid-therapy-and-adrenal-suppression.T./)。
