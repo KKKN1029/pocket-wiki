@@ -271,3 +271,10 @@
 - [x] 実関数・構文・他薬剤データ同一性 57チェック合格。コード 9c22dd2d54509735f5686144ea2fd508050745f8。
 - [ ] 新生児・低出生体重児の個別用量、全製品供給状況、実機および全薬剤回帰は保留。main未変更。
 - 原典：[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005C1053_3_03)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005M1059_3_03)、[L顆粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005E1020_3_03)、[英国SmPC](https://www.medicines.org.uk/emc/product/15785/smpc)、[JAID/JSC](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf)。
+
+### 2026-12-18 セフジニル（セフゾン・医師確認前）
+- [x] PMDA細粒・カプセル2026年10月第3版を照合。小児9〜18mg/kg/日 分3を維持、細粒100mg/gのみ換算。15歳以上は成人300mg/日分3とカプセル50/100mg換算を別行。生後1か月未満は計算対象外。画一的5〜7日間の記載を除き感染症別判断へ。
+- [x] 既存600mg/日上限は米国承認の別用法（6か月〜12歳、14mg/kg/日）の上限参照であり国内絶対上限ではないと明記。セファクロルの英国添文参考上限も含め画面に「参考上限（海外添文）」を表示。鉄剤・鉄添加製品による赤色便、腎機能の注意を記載。
+- [x] 実関数・構文・他薬剤データ同一性 24チェック合格。コード 97acef9bc74abbbf3af34d981e692d36a2bf6f40。
+- [ ] 新生児・低出生体重児、個別腎機能、全製品供給状況、実機は未確認。main未変更。
+- 原典：[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_6132013C1031_4_09)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_6132013M1029_4_08)、[DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b6c1b5d-a1d5-4e08-9077-2af3f38fea4e)。
