@@ -278,3 +278,10 @@
 - [x] 実関数・構文・他薬剤データ同一性 24チェック合格。コード 97acef9bc74abbbf3af34d981e692d36a2bf6f40。
 - [ ] 新生児・低出生体重児、個別腎機能、全製品供給状況、実機は未確認。main未変更。
 - 原典：[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_6132013C1031_4_09)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/171911_6132013M1029_4_08)、[DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b6c1b5d-a1d5-4e08-9077-2af3f38fea4e)。
+
+### 2026-12-18 ミノサイクリン（ミノマイシン・医師確認前）
+- [x] 顆粒2%（20mg/g）の承認小児2〜4mg/kg/日 分1〜2を維持（既存200mg/日を成人通常量上端由来参考上限として明記）。小児科学会2025年4月資料表2のマイコプラズマ肺炎2〜4mg/kg/日 分2、最大200mg/日、7〜14日を独立行に実装。マクロライド無効・耐性判明時等の変更条件、他剤優先と8歳未満の注意を明記。
+- [x] カプセル50/100mg・錠50mg・後発錠100mgを登録、成人初回100〜200mg/回、維持100mg/回 12または24時間毎を分離。顆粒と成人固形製剤の換算分離。15歳境界、8歳未満計算外はアプリ方針。食道障害・金属含有製剤との服用間隔を注記。
+- [x] 実関数・構文・他薬剤データ同一性 36チェック合格。コード d212ce0479b36073b164a1b1c18e2ed0c1a948f9。
+- [ ] 静注・ざ瘡特異的用量、各剤形供給状況、実機未確認。main未変更。
+- 原典：[顆粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152005D1094_3_07)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152005M1043_3_07)、[錠50mg](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067451)、[後発錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_6152005F1095_1_10)、[日本小児科学会2025年4月22日](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
