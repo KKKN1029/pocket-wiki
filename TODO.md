@@ -264,3 +264,10 @@
 - [x] p.134およびPMDA配合顆粒組成（TMP80mg/g）に基づき、主表示を有効成分合算量から実際の顆粒製剤量（TMP mg÷80）へ訂正。20kg例：一般治療2〜3g/日、UTI予防0.5g/日。TMP量・錠換算併記。PCP各用量等は変更しない。
 - [x] 実関数・JS構文計39チェック合格。コード 711891f596b3ef6f4382dcaf6e702960f3761792。
 - [ ] 実機、特殊感染症・腎機能別用量は保留。main未変更。
+
+### 2026-12-18 セファクロル（ケフラール・医師確認前）
+- [x] 通常細粒100mg/g、カプセル250mg、L顆粒375mg/包を分離。小児通常細粒20〜40mg/kg/日 分3、既存1g/日上限は英国SmPC 4.2の小児参考上限として明記。国内絶対上限ではない。通常カプセル20kg以上750mg/日分3、L顆粒20kg以上750/1500mg/日分2朝夕の承認用量を独立表示。L製剤はUTI適応なし、包開封・制酸剤に注意。
+- [x] JAID/JSC 2015に従いUTI再発予防5〜10mg/kg/日 分1眠前（国内適応外、上限記載なし）を追加。初回全例ではなく個別判断、通常細粒のみに換算。生後1か月未満自動計算除外と15歳成人区分はアプリ方針。
+- [x] 実関数・構文・他薬剤データ同一性 57チェック合格。コード 9c22dd2d54509735f5686144ea2fd508050745f8。
+- [ ] 新生児・低出生体重児の個別用量、全製品供給状況、実機および全薬剤回帰は保留。main未変更。
+- 原典：[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005C1053_3_03)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005M1059_3_03)、[L顆粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672173_6132005E1020_3_03)、[英国SmPC](https://www.medicines.org.uk/emc/product/15785/smpc)、[JAID/JSC](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf)。
