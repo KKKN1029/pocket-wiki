@@ -285,3 +285,10 @@
 - [x] 実関数・構文・他薬剤データ同一性 36チェック合格。コード d212ce0479b36073b164a1b1c18e2ed0c1a948f9。
 - [ ] 静注・ざ瘡特異的用量、各剤形供給状況、実機未確認。main未変更。
 - 原典：[顆粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152005D1094_3_07)、[カプセル](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152005M1043_3_07)、[錠50mg](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067451)、[後発錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_6152005F1095_1_10)、[日本小児科学会2025年4月22日](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
+
+### 2026-12-18 オゼックス（トスフロキサシン・新規登録・医師確認前）
+- [x] その他の抗菌薬（ニューキノロン系）へ新規追加。塩水和物換算12mg/kg/日 分2（最大360mg/日・180mg/回）、15%細粒150mg/g・60mg錠を登録。錠数は添文7.2の15/20/25/30kg以上に一致する場合のみ自動表示、その他は細粒を検討。小児承認適応、マクロライド無効等のマイコプラズマ肺炎7〜14日、食直前または食後、関節障害・腎障害・相互作用・禁忌を明記。
+- [x] 成人通常量300〜450mg/日 分2〜3を明示、300mg分2・450mg分3の例を独立表示。1歳未満計算外・15歳成人区分はアプリ方針（成人用錠の適応菌種に肺炎マイコプラズマ記載なしを注記）。
+- [x] 薬剤数165→166、実関数・構文・他薬剤/疾患データ同一性 44チェック合格。コード 32e078397275fbe9041056dab246e09b94399282。
+- [ ] 成人特殊感染症・重症用量の自動計算、供給状況、実機未確認。main未変更。
+- 原典：[小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6241010C1024_2_08)、[成人用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6241010F1020_2_08)、[日本小児科学会2025年4月22日](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
