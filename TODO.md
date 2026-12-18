@@ -258,3 +258,9 @@
 - [x] 実際の用量・製剤換算・分1表示・年齢境界・既存用量不変・UI不変の20チェック、JS構文2本合格。コード 3b7565b34ff18dbeeedc42cd2f882e68cd7048f4。
 - [ ] 実機、全薬剤回帰、成人尿路感染症予防は未確認。main未公開、髄膜炎保留。
 - 原典：[JAID/JSC 2015](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf)、[PCH](https://www.health.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Trimethoprim-Sulphamethoxazole.pdf)。
+
+### 2026-12-18 ST合剤 提供資料に基づく通常量・顆粒表示修正（医師確認前）
+- [x] ユーザー提供の小児抗菌薬資料 pp.132–136（書名・版未確認）のp.133を参照し、一般感染症治療・UTIの内服移行の小児通常量をTMP 8〜12mg/kg/日 分2へ変更。国内未承認、PCH標準8mg/kg/日、参考上限320mg/日は明記。UTI予防2mg/kg/日 分1とは区別。
+- [x] p.134およびPMDA配合顆粒組成（TMP80mg/g）に基づき、主表示を有効成分合算量から実際の顆粒製剤量（TMP mg÷80）へ訂正。20kg例：一般治療2〜3g/日、UTI予防0.5g/日。TMP量・錠換算併記。PCP各用量等は変更しない。
+- [x] 実関数・JS構文計39チェック合格。コード 711891f596b3ef6f4382dcaf6e702960f3761792。
+- [ ] 実機、特殊感染症・腎機能別用量は保留。main未変更。
