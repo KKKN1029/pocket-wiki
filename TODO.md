@@ -307,3 +307,11 @@
 - [x] 実関数・構文・他薬剤データ同一性 63チェック合格。コード 32615f1211b318e46e2eede3f4cb8e11374f43b7。
 - [ ] 急性増悪の院内反復吸入・希釈プロトコル、全製品供給状況、実機は保留。main未変更。
 - 原典：[ベネトリン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_2254700G2034_1_08)、[サルタノール](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/340278_2254700G4037_1_12)、[メプチン液](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G1032_1_12)、[メプチンエアー](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G9033_1_09)、[キッド](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704G8037_1_09)、[スイング](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180078_2259704Y1020_1_05)、[ホクナリン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/671450_2259707S1020_7_02)。
+
+### 2026-12-18 プレドニゾロン経口（プレドニン・医師確認前）
+- [x] 国内喘息指針2020表13・2023総説表2の経口1〜2mg/kg/日 分1〜3、最大60mg/日、通常3〜5日を反映。旧2017参考量0.5〜1mg/kg/日 分3は現行計算から除外。GINA2026の別上限（2歳未満20、2〜5歳30、6〜11歳40mg/日）を混同しないよう注記。15歳以上はGINA成人・青年の40〜50mg/日 分1、5〜7日を独立。
+- [x] 国内添文の川崎病急性期解熱後内服移行2mg/kg/日 分3、最大60mg/日を追加。有熱期静注・IVIG不応予測/不応例等・個別漸減に注意。適応不明な汎用量は自動計算しない。成人一般通常量5〜60mg/日は絶対上限と区別。
+- [x] 散1%（10mg/g）・錠1/2.5/5mg、禁忌、注意事項を照合。散は算術換算、錠は固定量かつ全分割候補で整数の場合のみ換算。15歳境界はアプリ方針。
+- [x] 実関数・構文・他薬剤同一性 35チェック合格。コード 695ae9e86518c7227b7d7041a3b06c5dcfb78225。
+- [ ] 他疾患（腎疾患等）・長期漸減・静注用量・供給・実機は未確認/保留。main未変更。
+- 原典：[プレドニン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_2456001F1310_4_07)、[散1%・錠5mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400061_2456001F1353_2_12)、[錠1mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/100898_2456001F1345_2_30)、[錠2.5mg](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530100_2456001F1361_2_15)、[JPGL2020](https://www.sciencedirect.com/science/article/pii/S1323893020300174)、[2023総説](https://www.jstage.jst.go.jp/article/arerugi/72/4/72_323/_pdf/-char/ja)、[GINA2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)。
