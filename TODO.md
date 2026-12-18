@@ -252,3 +252,9 @@
 - [x] JS構文2本、実関数114チェック（既存小児数値、年齢境界、成人量、内服製剤換算、成分・製剤量区別、他薬剤表示回帰、他データ同一性）合格。コード 362f738bdf9085432f2237c7e206242d84076ea1。
 - [ ] 実機、全薬剤回帰、供給状況、静注用量・特殊条件の自動計算は未確認/保留。main未公開、髄膜炎保留。
 - 原典：[バクタ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/343018_6290100D1088_2_09)、[バクトラミン内服](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/431010_6290100D1096_2_08)、[バクトラミン注](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/431010_6419500A1020_3_06)、[PCH](https://www.health.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Trimethoprim-Sulphamethoxazole.pdf)、[NIH](https://clinicalinfo.hiv.gov/en/guidelines/pediatric-opportunistic-infection/pneumocystis-jirovecii-pneumonia)。
+
+### 2026-12-18 ST合剤 尿路感染症再発予防の追加（医師確認前）
+- [x] ユーザー指摘によりVCUG等の精査までのつなぎを含む尿路感染症再発予防をPCP予防とは別行に追加。TMP 2mg/kg/日・分1眠前（JAID/JSC 2015）、TMP 80mg/日を海外PCH指針由来の参考上限とし国内適応外を明記。初回UTI全例のルーチン投与ではない。生後2か月〜15歳未満のアプリ条件を維持。
+- [x] 実際の用量・製剤換算・分1表示・年齢境界・既存用量不変・UI不変の20チェック、JS構文2本合格。コード 3b7565b34ff18dbeeedc42cd2f882e68cd7048f4。
+- [ ] 実機、全薬剤回帰、成人尿路感染症予防は未確認。main未公開、髄膜炎保留。
+- 原典：[JAID/JSC 2015](https://www.kansensho.or.jp/uploads/files/guidelines/guideline_JAID-JSC_2015_urinary-tract.pdf)、[PCH](https://www.health.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Trimethoprim-Sulphamethoxazole.pdf)。
