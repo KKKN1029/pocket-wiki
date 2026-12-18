@@ -292,3 +292,10 @@
 - [x] 薬剤数165→166、実関数・構文・他薬剤/疾患データ同一性 44チェック合格。コード 32e078397275fbe9041056dab246e09b94399282。
 - [ ] 成人特殊感染症・重症用量の自動計算、供給状況、実機未確認。main未変更。
 - 原典：[小児用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6241010C1024_2_08)、[成人用](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400022_6241010F1020_2_08)、[日本小児科学会2025年4月22日](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
+
+### 2026-12-18 ドキシサイクリン（ビブラマイシン・医師確認前）
+- [x] 既存の米国小児非重症用量（8歳超、45kg未満：初日4.4mg/kg/日分2・維持2.2mg/kg/日分1〜2）を維持。重症・生命を脅かす感染症の4.4mg/kg/日分2と区別し、CDCリケッチア症における100mg/回上限を明記。国内一般小児用量・マイコプラズマ適応外とJPS2025年の原則8歳以上を注記。
+- [x] 45kg以上の参照成人行を追加：初日200mg/日 分1〜2、維持100mg/日 分1、重症200mg/日 分2。小児に関しては45kg境界を優先し、18歳以上45kg未満は成人個別確認で換算外。年齢・体重範囲外は実関数でも計算除外。錠50/100mgの整数錠換算のみ表示し、端数調剤は個別確認。
+- [x] 実関数・構文・他薬剤データ同一性 73チェック合格。コード 42432ae35814c28d4251745e42c64f27edc86c2f。
+- [ ] 特殊感染症・予防・調剤可否、供給、実機未確認。main未変更。
+- 原典：[PMDA](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/672212_6152004F1074_3_04)、[DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fad03768-f1d2-459f-965e-0ec29f189f1f)、[CDC](https://www.cdc.gov/other-spotted-fever/hcp/clinical-care/index.html)、[日本小児科学会](https://www.jpeds.or.jp/uploads/files/20250422_maikopurazuma.pdf)。
