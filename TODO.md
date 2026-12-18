@@ -190,3 +190,10 @@
 - [x] エリックス点眼液0.25%（1319725Q1035）は[厚労省2020年1月薬価資料](https://www.mhlw.go.jp/topics/2019/08/dl/tp20200122-01_03.pdf)で2020年3月31日経過措置期限、[2026年10月薬価資料](https://www.mhlw.go.jp/topics/2026/04/dl/tp20261014-01_03.pdf)で非掲載を確認。旧添文2018年3月第7版（保存PDF）で旧用量1回1〜2滴・分4、2.5mg/mL、成分過敏症禁忌、低出生体重児・新生児・乳児の安全性未確立、絶対上限の記載なしを確認。現行の処方候補外として旧ID・一般名・検索性を保持し、用量・剤形の候補を非表示。[旧添文](https://s3-ap-northeast-1.amazonaws.com/medley-medicine/prescriptionpdf/380086_1319725Q1035_1_05.pdf)
 - [x] JS構文2本、実関数の候補・換算抑止・検索・詳細表示56件、他163剤の実用量関数差分回帰2392件合格。bundle外と他データ不変。コード 1b0d0f5b3cf98b63b2ea36bb8e1c3e80b4285fb0。
 - [ ] メーカー個別販売終了通知、実機は未確認。次回：リノコート等の製品別原典照合。main未公開、髄膜炎保留。
+
+### 2026-12-18 ベクロメタゾン点鼻レビュー（医師確認前）
+- [x] リノコートパウダー25μg・カプセル50μgはPMDA電子添文削除情報（各2023年3月・2021年11月、経過措置満了）を確認し処方候補から除外。アルロイヤーはCEOへ、タウナスは杏林へ販売名変更。杏林の現行供給は未確認のため候補保留。
+- [x] トーワ25μg粉末：両鼻腔100μg/日・分2、絶対上限記載なし、2027年5月在庫終了予定（販売終了扱いにしない）。サワイ・CEO・DSPの50μg液剤：小児200μg/日・分2、最大400μg/日、成人400μg/日・分4、最大800μg/日を電子添文で照合し別表示。5歳以下の臨床試験なしを禁忌と区別し、6歳未満は用量表示保留。15歳境界はアプリ方針。禁忌・成長観察を追記。
+- [x] JS構文2本・実関数394チェック（年齢境界、体重不変、日量・分割、上限表示、誤換算なし）、他163剤・実関数差分回帰2072件合格。その他データ・bundle外HTML/CSS/JS不変。コード e4deee7448391380236d953499e5c7965f0bb09d。
+- [ ] 杏林製剤の現行供給・最新版原典、後発品ごとの供給、海外上限、iPhone実機は未確認。次回：残り抗アレルギー薬（眼瞼クリームなど）の登録要否・未レビュー項目を確認し、その後は非髄膜炎抗菌薬へ。髄膜炎保留、main未公開。
+- 原典：[トーワ 2022年10月第1版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480235_1329702R7034_1_05)、[サワイ 2024年3月第1版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_1329702R3195_1_02)、[CEO 2024年7月第2版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/380999_1329702R3209_1_03)、[DSP 2022年4月第2版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480115_1329702R3217_1_02)、[トーワ販売中止予定](https://med.towayakuhin.co.jp/medical/product/fileloader.php?id=81674&t=4)、[リノコートパウダー電子添文削除](https://www.info.pmda.go.jp/psearch/tenpulist.jsp?DATE=20230301)、[リノコートカプセル電子添文削除](https://www.info.pmda.go.jp/psearch/tenpulist.jsp?DATE=20211101)、[CEO販売名変更](https://www.ceolia.co.jp/wp-content/uploads/2020/09/product_news_20200902.pdf)、[タウナス販売名変更](https://www.med.kyorin-rmd.com/news/pdf/2021/210311taunus.pdf)。
