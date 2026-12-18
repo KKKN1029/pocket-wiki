@@ -197,3 +197,8 @@
 - [x] JS構文2本・実関数394チェック（年齢境界、体重不変、日量・分割、上限表示、誤換算なし）、他163剤・実関数差分回帰2072件合格。その他データ・bundle外HTML/CSS/JS不変。コード e4deee7448391380236d953499e5c7965f0bb09d。
 - [ ] 杏林製剤の現行供給・最新版原典、後発品ごとの供給、海外上限、iPhone実機は未確認。次回：残り抗アレルギー薬（眼瞼クリームなど）の登録要否・未レビュー項目を確認し、その後は非髄膜炎抗菌薬へ。髄膜炎保留、main未公開。
 - 原典：[トーワ 2022年10月第1版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480235_1329702R7034_1_05)、[サワイ 2024年3月第1版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300119_1329702R3195_1_02)、[CEO 2024年7月第2版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/380999_1329702R3209_1_03)、[DSP 2022年4月第2版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480115_1329702R3217_1_02)、[トーワ販売中止予定](https://med.towayakuhin.co.jp/medical/product/fileloader.php?id=81674&t=4)、[リノコートパウダー電子添文削除](https://www.info.pmda.go.jp/psearch/tenpulist.jsp?DATE=20230301)、[リノコートカプセル電子添文削除](https://www.info.pmda.go.jp/psearch/tenpulist.jsp?DATE=20211101)、[CEO販売名変更](https://www.ceolia.co.jp/wp-content/uploads/2020/09/product_news_20200902.pdf)、[タウナス販売名変更](https://www.med.kyorin-rmd.com/news/pdf/2021/210311taunus.pdf)。
+
+### 2026-12-18 アレジオン眼瞼クリームの追加（医師確認前）
+- [x] [PMDA電子添文 2025年2月第2版](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/300237_1319762N1021_1_02) 第2・3・4・6・8・9.7・11・14・22節確認。0.5%（塩酸塩5mg/g）、2gチューブ、片眼約30mgのクリームを上下眼瞼に分1。12歳未満は試験なし（禁忌ではない）として個別判断表示。眼内投与不可、他眼局所剤の後に塗布、成分過敏症禁忌。絶対上限記載なし。
+- [x] 点眼剤・内服とは別の外用薬IDで登録、既存薬剤のデータとHTML/CSS/JS不変。JS構文2本、対象実関数16チェック合格。コード 33df4d6424098689ff4fe2dbbc1d74c9fb7e7743。
+- [ ] 未確認：iPhone実機、全量回帰、12歳未満の追加エビデンス。以後は個別変更に絞ったテストを実施。次は非髄膜炎抗菌薬の既存TODO・登録用量の原典照合を優先（点眼の非抗アレルギー薬は後続）。main未公開、髄膜炎保留。
