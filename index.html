@@ -131,6 +131,23 @@ function rxSectionLabel(d,parent){
  if(parent==='鎮咳去痰薬・気管支喘息治療薬'&&d.category!=='喘息薬')return d.category;
  return shortCategory(d);
 }
+function rxRowsBySection(label,rows){
+ const plain=items=>items.map(drugRow).join('');
+ if(page.catGroup==='抗アレルギー薬・ステロイド薬'&&label==='抗アレルギー薬')return allergySections(rows);
+ const asthma=label==='気管支喘息治療薬',ceph=label==='セフェム系',bowel=label==='便秘薬';
+ if(!asthma&&!ceph&&!bowel)return plain(rows);
+ const groups=new Map((asthma?['吸入薬','内服薬','貼付薬']:ceph?['内服薬','注射薬']:['浸透圧性下剤','刺激性下剤','浣腸液']).map(k=>[k,[]]));
+ for(const d of rows){
+  const route=d.route||'';
+  const key=bowel?d.subcategory:/内服|経口/.test(route)?'内服薬':/吸入/.test(route)?'吸入薬':/経皮|貼付/.test(route)?'貼付薬':/静注|筋注|注射|点滴/.test(route)?'注射薬':null;
+  const title=groups.has(key)?key:'その他';
+  if(!groups.has(title))groups.set(title,[]);
+  groups.get(title).push(d);
+ }
+ const active=[...groups].filter(([,items])=>items.length);
+ if(active.length<2)return plain(rows);
+ return active.map(([title,items])=>'<div class="allergy-subtitle">'+esc(title)+'</div>'+plain(items)).join('');
+}
 function rxSectionList(ds){
  const searching=!!query.trim();
  const buckets=new Map(rxSections.get(page.catGroup).map(label=>[label,[]]));
@@ -142,7 +159,7 @@ function rxSectionList(ds){
  return [...buckets].map(([label,rows])=>{
   if(!rows.length)return '';
   const open=searching||page.expandedRx?.includes(label);
-  const list=page.catGroup==='抗アレルギー薬・ステロイド薬'&&label==='抗アレルギー薬'?allergySections(rows):rows.map(drugRow).join('');
+  const list=rxRowsBySection(label,rows);
   return '<details class="rx-fold" data-rx-section="'+esc(label)+'"'+(open?' open':'')+'><summary><strong>'+esc(label)+'</strong><small>'+rows.length+'件</small>'+icon('chevron')+'</summary>'+list+'</details>';
  }).join('');
 }
