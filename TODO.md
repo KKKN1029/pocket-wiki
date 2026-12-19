@@ -368,3 +368,18 @@
 - [x] 構文、データ不変、全表示10、保湿7、皮膚保護消炎3、詳細リンク、写真リンク、タブ選択の計22チェック成功。コード c6e5e70145f0302085a2db1b316aa266b32576ce。
 - [ ] ローカルブラウザの実行環境不足で実機・レイアウト未確認。個別の使用感は患者と基剤により異なる。
 - 出典：[マルホ剤形別](https://www.maruho.co.jp/medical/articles/hirudoid/howto/form.html)、[日本皮膚科学会AD2024](https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/ADGL2024.pdf)、[吉田製薬亜鉛華比較](https://www.yoshida-pharm.co.jp/product/detail_3.html)、[小児科2024おむつかぶれ](https://webview.isho.jp/journal/detail/abs/10.18888/sh.0000003254)、各薬剤の電子添文。製品写真は個別のメーカー・くすりのしおりリンク。
+
+### 2026-12-19 保湿薬比較：実物の製品写真へ変更
+- [x] ユーザーの修正指示によりAI作成の質感イメージを削除。10剤形の実際の包装・容器写真を各カードのサムネイルに掲載し、タップで拡大。各写真に出典リンク、薬剤情報へのリンク、通信エラー時のフォールバックを追加。公開元の外部画像参照であり未転載・オフライン表示は不可。包装変更はあり得る。
+- [x] 10画像の出典を原サイト・画像検索・直接画像表示で照合。薬剤データ173件と既存吸入薬の画像は変更なし。JS構文、タブ別10/7/3枚の画像・拡大・出典・代替表示の20チェックを確認。コード 21b109d8097bca2d263c1fb506d007971470cc90。
+- [ ] iPhone実機、外部サイトからの画像ロードの端末別確認は未実施。
+- ヒルドイドソフト軟膏：[画像出典](https://www.maruho.co.jp/medical/products/hirudoid/index.html)・[写真](https://www.maruho.co.jp/medical/sites/files/images/products/photo/hirudoidsoft_tbf25_1.jpg)
+- ヒルドイドクリーム：[画像出典](https://www.maruho.co.jp/medical/products/hirudoid/index.html)・[写真](https://www.maruho.co.jp/medical/sites/files/images/products/photo/hirudoidcream_tbf25_1.jpg)
+- ヒルドイドローション：[画像出典](https://www.maruho.co.jp/medical/products/hirudoid/index.html)・[写真](https://www.maruho.co.jp/medical/sites/files/images/products/photo/hirudoidlot_btf25_1.jpg)
+- ヒルドイドフォーム：[画像出典](https://ayasehihuka.jp/hirudoid.html)・[写真](https://ayasehihuka.jp/img/hildoid_06.jpg)
+- プロペト・白色ワセリン：[画像出典](https://www.maruishi-pharm.co.jp/medical/products/14181/)・[写真](https://www.maruishi-pharm.co.jp/medical/media/propeto100g_20231130_01_00.png)
+- ウレパールクリーム：[画像出典](https://ameblo.jp/eemp3367/entry-12888829654.html)・[写真](https://stat.ameba.jp/user_images/20250305/23/eemp3367/5b/7a/j/o0775058115551368135.jpg)
+- ケラチナミンコーワクリーム：[画像出典](https://medical.kowa.co.jp/medical/product/product-22/)・[写真](https://medical.kowa.co.jp/uploads/product/22/2-ext_053_02-640x480.jpg)
+- 亜鉛華軟膏：[画像出典](https://www.kenei-pharm.com/medical/products/1273/)・[写真](https://www.kenei-pharm.com/cms/wp-content/uploads/2016/11/zoom_doctor_pro_image14494676440.png)
+- 亜鉛華単軟膏：[画像出典](https://www.yoshida-pharm.co.jp/product/detail_3.html)・[写真](https://www.yoshida-pharm.co.jp/images/photo/3889.jpg)
+- アズノール軟膏：[画像出典](https://kamitsure-pharmacy.com/kusuri/other-ointment/azunol-o/)・[写真](https://kamitsure-pharmacy.com/wp-content/uploads/2021/11/%E3%82%A2%E3%82%BA%E3%83%8E%E3%83%BC%E3%83%AB%E8%BB%9F%E8%86%8F.jpg)
