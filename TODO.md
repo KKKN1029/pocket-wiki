@@ -383,3 +383,10 @@
 - 亜鉛華軟膏：[画像出典](https://www.kenei-pharm.com/medical/products/1273/)・[写真](https://www.kenei-pharm.com/cms/wp-content/uploads/2016/11/zoom_doctor_pro_image14494676440.png)
 - 亜鉛華単軟膏：[画像出典](https://www.yoshida-pharm.co.jp/product/detail_3.html)・[写真](https://www.yoshida-pharm.co.jp/images/photo/3889.jpg)
 - アズノール軟膏：[画像出典](https://kamitsure-pharmacy.com/kusuri/other-ointment/azunol-o/)・[写真](https://kamitsure-pharmacy.com/wp-content/uploads/2021/11/%E3%82%A2%E3%82%BA%E3%83%8E%E3%83%BC%E3%83%AB%E8%BB%9F%E8%86%8F.jpg)
+
+
+### 2026-12-19 外用ステロイド薬9剤
+- [x] 外用薬に外用ステロイド薬のトグルを追加。IV群（ロコイド、キンダベート、アルメタ、リドメックス）、III群（リンデロン-V、メサデルム）、II群（アンテベート、フルメタ）、I群（デルモベート）を強さ別に整理。V群は未登録。
+- [x] 国内電子添文の規格・外用方法・小児注意、AD診療GL2024のランク・急性増悪/改善後の回数・FTU目安を反映。リンデロン-Vローションは1.2mg/mL、VGと別薬。体重換算なし。既存の173薬剤データを保持し182剤に増加。
+- [ ] 実機、製剤の供給状況、個別の投与期間を未確認。ユーザーの臨床レビュー前（未確認ステータス）。次は非ステロイド性アトピー治療外用薬。
+- 出典：各薬剤のPMDAリンクと[アトピー性皮膚炎診療ガイドライン2024（表8〜10）](https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/ADGL2024.pdf)を各薬剤に記録。
