@@ -333,3 +333,11 @@
 ### 2026-12-19 抗菌薬・鎮咳去痰薬の一覧
 - [x] 抗菌薬34件を7見出し、鎮咳・去痰薬9件を3見出しで開閉。検索結果の自動展開とアプリ内の戻る操作でのスクロール位置復元を追加。
 - [x] トグル4グループの全経路と経路別の件数・重複・漏れ、検索展開、薬剤データ不変を確認。実機でのスクロール復元は未確認。f4bd6c5cc720732b007c8d92c8b10f163546b276
+
+### 2026-12-19 制吐薬2剤（医師確認前）
+- [x] プリンペラン：シロップ添文の小児塩酸塩0.5〜0.7mg/kg/日 分2〜3（塩基0.38〜0.53mg/kg/日）・1mg/mLを照合。成人通常量由来の参考上限30mg/日を維持。細粒20mg/g・錠5mgの塩酸塩規格を明示し小児用量の添文記載があるシロップのみ小児換算。未確認錠10mgは規格から除外。
+- [x] ナウゼリン：小児内服6歳未満1〜2mg/kg/日、6歳以上1mg/kg/日を限度、双方分3・30mg/日以下。DS10mg/g、錠・OD錠の適応差。坐剤10mg/回（3歳未満）・30mg/回（3歳以上）1日2〜3回は別表示。成人量を独立し、小児DSと混同しない。
+- [x] 2024年小児消化管感染症指針CQ1-4の制吐薬非投与提案、2026年電子添文の重篤な不整脈・心突然死リスク、禁忌、年齢別注意を反映。年齢未入力・生後1か月未満は自動換算外、15歳以上成人区分はアプリ方針。処方丸めは個別判断。
+- [x] 実関数・年齢境界・製剤換算 39チェック、全JS構文、他薬剤・疾患データ不変を確認。コード 1193084fc18764a55adc97e008784879e0c18890。
+- [ ] 実機・製品供給状況、個別病態や海外用量は未確認。医師確認前、main未変更。
+- 出典：[プリンペランシロップ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004Q1090_2_05)、[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004C1077_2_06)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004F1200_2_08)、[ナウゼリンDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005R1163_1_12)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005F1027_1_21)、[OD錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005F3020_1_09)、[坐剤](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399714J1026_1_16)、[小児消化管感染症指針2024](https://www.jspid.jp/wp-content/uploads/2024/06/guideline2024_noprint.pdf)。
