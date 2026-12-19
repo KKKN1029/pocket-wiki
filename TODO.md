@@ -341,3 +341,11 @@
 - [x] 実関数・年齢境界・製剤換算 39チェック、全JS構文、他薬剤・疾患データ不変を確認。コード 1193084fc18764a55adc97e008784879e0c18890。
 - [ ] 実機・製品供給状況、個別病態や海外用量は未確認。医師確認前、main未変更。
 - 出典：[プリンペランシロップ](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004Q1090_2_05)、[細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004C1077_2_06)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530169_2399004F1200_2_08)、[ナウゼリンDS](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005R1163_1_12)、[錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005F1027_1_21)、[OD錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399005F3020_1_09)、[坐剤](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/230124_2399714J1026_1_16)、[小児消化管感染症指針2024](https://www.jspid.jp/wp-content/uploads/2024/06/guideline2024_noprint.pdf)。
+
+### 2026-12-19 便秘薬3剤・保湿薬4剤（医師確認前）
+- [x] マグミット2025年小児承認：1歳以上20〜80mg/kg/日 分2食後、開始40mg/kg/日。国内小児試験2g/日を参考上限として画面に明示（添文の絶対上限とは区別）。細粒833mg/g・錠100/250/330/500mgの換算、成人通常量、血清Mg監視を追加。
+- [x] モビコール2026年9月の1歳への適応拡大を反映。年齢別開始・最大・増量幅、LD/HDの水60/120mLと禁忌を明記。
+- [x] ラキソベロン0.75%は電子添文の年齢別滴数・mL表示。12か月は添文の2区分が重複するので両方表示し個別判断。15歳までは添文の小児用量、16歳から成人通常量。生後1か月未満表示外（アプリ方針）、錠・DS・他液は未照合。
+- [x] 外用薬に保湿薬とざ瘡治療薬の独立トグル。保湿薬4剤（ヘパリン類似物質4剤形、白色ワセリン、尿素10%、尿素20%）を追加。体重換算不要。薬剤166→170。構文、年齢境界、製剤換算、全薬剤の同一性（対象以外）、外用グループ 63チェック合格。コード 7f3a330d8297796cdd9d0b04f14dfb08ef9e864a。
+- [ ] 実機・供給・調剤時丸め・個別病態の確認は未実施。医師確認前、main未変更。次は頻用外用ステロイド薬。
+- 出典：[マグミット細粒](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/731040_2344009C1055_5_04)、[マグミット錠](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/731040_2344009F1035_B_05)、[モビコール](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/111890_2359110B2025_1_02)、[ラキソベロン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/470310_2359005S1240_1_09)、[ヒルドイド](https://www.pmda.go.jp/PmdaSearch/bookSearch/01/14987213052817)、[プロペト](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/730119_7121703X1330_1_11)、[白色ワセリン](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/400069_7121703X1194_4_01)、[ウレパール10%](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/180079_2669701N1044_1_07)、[ケラチナミン20%](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/270072_2669701N2067_1_04)。
