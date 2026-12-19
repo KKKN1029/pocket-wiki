@@ -108,13 +108,25 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 
 const shortCategories={'抗ウイルス薬':'抗ウイルス薬','抗アレルギー薬':'抗アレルギー薬','解熱鎮痛薬':'解熱鎮痛薬','喘息薬':'気管支喘息治療薬','ステロイド薬':'ステロイド薬','鎮咳薬':'鎮咳去痰薬・気管支喘息治療薬','鎮咳去痰薬':'鎮咳去痰薬・気管支喘息治療薬','去痰薬':'鎮咳去痰薬・気管支喘息治療薬','制吐薬':'制吐薬','整腸薬・止痢薬':'整腸薬・止痢薬','便秘治療薬':'便秘薬','消化器':'消化器薬','けいれん治療薬':'抗けいれん薬','その他の抗菌薬':'その他の抗菌薬'};
 function shortCategory(d){return shortCategories[d.category]||d.category||'その他'}
+const rxSubgroups=new Map([
+ ['点眼薬',new Map([
+  ['抗アレルギー薬・H1拮抗','抗アレルギー薬（H1拮抗薬）'],
+  ['抗アレルギー薬・メディエーター遊離抑制','抗アレルギー薬（遊離抑制薬）'],
+  ['消炎','消炎薬'],['ステロイド','ステロイド薬'],['ステロイド+抗菌薬合剤','ステロイド薬・抗菌薬配合剤']
+ ])],
+ ['点鼻薬',new Map([['抗アレルギー薬','抗アレルギー薬'],['ステロイド','ステロイド薬']])],
+ ['抗ウイルス薬',new Map([['抗インフルエンザ薬','抗インフルエンザ薬'],['抗ヘルペス薬','抗ヘルペス薬']])],
+ ['消化器薬',new Map([['H2受容体拮抗薬','H2受容体拮抗薬'],['プロトンポンプ阻害薬 (PPI)','プロトンポンプ阻害薬（PPI）']])]
+]);
 const rxSections=new Map([
+ ...Array.from(rxSubgroups,([group,labels])=>[group,[...labels.values()]]),
  ['抗菌薬',['ペニシリン系','セフェム系','カルバペネム系','モノバクタム系','マクロライド系','テトラサイクリン系','アミノグリコシド系','キノロン系','グリコペプチド系','その他の抗菌薬']],
  ['鎮咳去痰薬・気管支喘息治療薬',['鎮咳薬','鎮咳去痰薬','去痰薬','気管支喘息治療薬']],
  ['制吐薬・整腸薬・止痢薬・便秘薬',['制吐薬','整腸薬・止痢薬','便秘薬']],
  ['抗アレルギー薬・ステロイド薬',['抗アレルギー薬','ステロイド薬']]
 ]);
 function rxSectionLabel(d,parent){
+ if(rxSubgroups.has(parent))return rxSubgroups.get(parent).get(d.subcategory)||d.subcategory||'その他';
  if(parent==='抗菌薬')return antibioticFamily(d);
  if(parent==='鎮咳去痰薬・気管支喘息治療薬'&&d.category!=='喘息薬')return d.category;
  return shortCategory(d);
@@ -130,7 +142,7 @@ function rxSectionList(ds){
  return [...buckets].map(([label,rows])=>{
   if(!rows.length)return '';
   const open=searching||page.expandedRx?.includes(label);
-  const list=label==='抗アレルギー薬'?allergySections(rows):rows.map(drugRow).join('');
+  const list=page.catGroup==='抗アレルギー薬・ステロイド薬'&&label==='抗アレルギー薬'?allergySections(rows):rows.map(drugRow).join('');
   return '<details class="rx-fold" data-rx-section="'+esc(label)+'"'+(open?' open':'')+'><summary><strong>'+esc(label)+'</strong><small>'+rows.length+'件</small>'+icon('chevron')+'</summary>'+list+'</details>';
  }).join('');
 }
@@ -139,7 +151,7 @@ document.addEventListener('toggle',e=>{
  if(!el.isConnected||!el.matches?.('details.rx-fold')||page.name!=='druglist'||query.trim())return;
  page.expandedRx=Array.from(document.querySelectorAll('details.rx-fold[open]'),x=>x.dataset.rxSection);
 },true);
-function drugGroup(d){for(const [parent,children] of rxSections)if(parent!=='抗菌薬'&&children.includes(shortCategory(d)))return parent;return /βラクタム|ペニシリン|セフェム|セファロスポリン|カルバペネム|モノバクタム|マクロライド|アミノグリコシド|テトラサイクリン|キノロン|グリコペプチド|その他の抗菌薬/.test(d.category)?'抗菌薬':shortCategory(d)}
+function drugGroup(d){for(const [parent,children] of rxSections)if(!rxSubgroups.has(parent)&&parent!=='抗菌薬'&&children.includes(shortCategory(d)))return parent;return /βラクタム|ペニシリン|セフェム|セファロスポリン|カルバペネム|モノバクタム|マクロライド|アミノグリコシド|テトラサイクリン|キノロン|グリコペプチド|その他の抗菌薬/.test(d.category)?'抗菌薬':shortCategory(d)}
 function antibioticFamily(d){const c=d.category||'',id=d.id||'';if(/^(imipenem-cilastatin|panipenem-betamipron|meropenem|doripenem|tebipenem-pivoxil)$/.test(id)||/カルバペネム/.test(c))return 'カルバペネム系';if(id==='aztreonam'||/モノバクタム/.test(c))return 'モノバクタム系';if(/βラクタム|ペニシリン/.test(c))return 'ペニシリン系';if(/セフェム|セファロスポリン/.test(c))return 'セフェム系';if(/マクロライド/.test(c))return 'マクロライド系';if(/テトラサイクリン/.test(c))return 'テトラサイクリン系';if(/アミノグリコシド/.test(c))return 'アミノグリコシド系';if(/キノロン/.test(c))return 'キノロン系';if(/グリコペプチド/.test(c))return 'グリコペプチド系';return 'その他の抗菌薬'}
 function rxCategoryGroups(){const pool=drugs.map(d=>getDrug(d.id)).filter(Boolean);const groups=[...new Set(pool.map(drugGroup))];const order=['抗菌薬','抗ウイルス薬','解熱鎮痛薬','抗アレルギー薬・ステロイド薬','鎮咳去痰薬・気管支喘息治療薬','消化器薬','制吐薬・整腸薬・止痢薬・便秘薬','抗けいれん薬','点眼薬','点鼻薬','外用薬'];return [...order.filter(c=>groups.includes(c)),...groups.filter(c=>!order.includes(c))].map(c=>btn(c,pool.filter(d=>drugGroup(d)===c).length+'件','rx-category:'+c,'pill')).join('')}
 function routeBadges(route){const parts=String(route||'').split(/[・／/、]/).map(x=>x.trim()).filter(Boolean);const group=x=>['点滴静注','静注'].includes(x)?'静注':['経口','内服','坐剤','座薬','散'].includes(x)?'内服':['外用','点眼','点鼻','点耳','経皮','塗布','貼付'].includes(x)?'外用':x;const labels=[...new Set(parts.map(group))];const palette={"内服":"#C45D5D","静注":"#3979B5","筋注":"#B86D36","吸入":"#398E82","外用":"#B58A42","浣腸":"#9270B5","経鼻":"#647C59","頬粘膜":"#777777","持続":"#3979B5"};return labels.map(x=>'<span class="route-tag route-filled" style="--route-color:'+(palette[x]||"#777777")+'" title="'+esc(parts.filter(p=>group(p)===x).join('・'))+'">'+esc(x)+'</span>').join('')}
