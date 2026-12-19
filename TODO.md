@@ -361,3 +361,10 @@
 - [x] ユーザーの公開指示。確認ブランチの薬剤・分類変更とmainの感冒セット・既存薬剤更新を統合。薬剤173件。亜鉛華軟膏20%／単軟膏10%、アズノール軟膏0.033%を追加し、外用薬に皮膚保護・消炎薬のトグルを追加。
 - [x] 他薬剤の変更の保持、JS構文、外用薬トグルの件数・重複・漏れを確認。実機・個別臨床判断・供給状況は未確認。
 - 出典：[亜鉛華20%](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480199_2649704M1112_2_11)、[亜鉛華10%](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/830039_2649710M2092_2_07)、[アズノール](https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/530263_2649716M1042_1_03)。
+
+### 2026-12-19 保湿薬・皮膚保護薬の剤形比較セット
+- [x] 処方セット「皮膚」および外用薬一覧・対象薬剤詳細から比較画面へ移動。すべて／保湿薬／皮膚保護・消炎薬タブ。ヒルドイド4剤形、ワセリン、尿素10・20%、亜鉛華軟膏20・10%、アズノールの計10剤形比較。既存薬剤173件の用量・データは変更しない。
+- [x] 各剤形の使用感・使い分け・用法・注意、薬剤詳細への遷移、メーカー等の製品写真リンク。製剤画像の無断転載を避けるため、生成による汎用質感イメージ（実薬写真ではない旨明記）をWebPに変換しHTML内に埋め込み、オフラインで表示。実際の包装写真は外部リンク。
+- [x] 構文、データ不変、全表示10、保湿7、皮膚保護消炎3、詳細リンク、写真リンク、タブ選択の計22チェック成功。コード c6e5e70145f0302085a2db1b316aa266b32576ce。
+- [ ] ローカルブラウザの実行環境不足で実機・レイアウト未確認。個別の使用感は患者と基剤により異なる。
+- 出典：[マルホ剤形別](https://www.maruho.co.jp/medical/articles/hirudoid/howto/form.html)、[日本皮膚科学会AD2024](https://www.dermatol.or.jp/dermatol/wp-content/uploads/xoops/files/guideline/ADGL2024.pdf)、[吉田製薬亜鉛華比較](https://www.yoshida-pharm.co.jp/product/detail_3.html)、[小児科2024おむつかぶれ](https://webview.isho.jp/journal/detail/abs/10.18888/sh.0000003254)、各薬剤の電子添文。製品写真は個別のメーカー・くすりのしおりリンク。
