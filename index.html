@@ -846,7 +846,7 @@ function compute239(id,x){
  }
  const extra=r===1||has('g')&&g<35;
  const stage=Math.max(cr||0,ur||0,extra?3:0);
- rows.unshift(['AKI病期',stage?'Stage '+stage:cr===null&&ur===null?'判定保留':'入力範囲で基準未満',extra?r===1?'腎代替療法開始':'eGFRが35未満に急性低下':'Cr・尿量などの最高病期',stage?'未評価項目で病期が上がる可能性あり':'未評価の項目からはAKIを除外できません',stage]);
+ rows.unshift(['AKI病期',stage?'Stage '+stage:cr===null&&ur===null?'判定保留':'入力範囲で基準未満',extra?r===1?'腎代替療法開始':'eGFRが35未満に急性低下':'Cr・尿量などの最高病期',stage===3?'KDIGOの最高病期':stage?'未評価項目で病期が上がる可能性あり':'未評価の項目からはAKIを除外できません',stage]);
  }else if(id==='urine'){
  const {y,m,u,p,a,k,n,v,c,s,b}=x,age=has('y')||has('m')?(y||0)*12+(m||0):null;
  if(!u)return [['尿検査','尿Crを入力']];
