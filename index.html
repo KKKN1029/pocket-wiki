@@ -235,7 +235,7 @@ body.dka-keyboard-open #dka-form{padding-bottom:0}
 .aki240-smallstage{display:inline-block;white-space:nowrap;padding:3px 4px;border-radius:5px;font-size:11px;font-weight:800}
 .aki240-stage-table td{font-size:12px}
 .aki240-stage-table td ul{margin:0;padding-left:13px;display:grid;gap:4px}
-.aki240-or{display:block;color:#6a7b83;font-size:10px;margin:4px 0}
+.ref240-nw{white-space:nowrap}.ref240-unit{font-size:10px;white-space:nowrap}.aki240-or{display:block;color:#6a7b83;font-size:10px;margin:4px 0}
 .aki240-cr-table th:first-child{width:30%}
 .aki240-cr-table td,.aki240-cr-table thead th:not(:first-child){text-align:center;white-space:nowrap}
 .aki240-cr-table tbody tr>*{vertical-align:middle}
@@ -1035,9 +1035,9 @@ function ref240Table(headers,rows,classes=''){
 }
 function aki240StageTable(){
  return ref240Table(['病期','血清Cr・その他','尿量'],[
- ['stage1','<span class="aki240-smallstage s1">Stage 1</span>','1.5〜2倍未満（7日以内）<span class="aki240-or">または</span>0.3 mg/dL以上の上昇（48時間以内）','<b>＜0.5</b> mL/kg/h<br>6〜12時間未満'],
- ['stage2','<span class="aki240-smallstage s2">Stage 2</span>','2〜3倍未満','<b>＜0.5</b> mL/kg/h<br>12時間以上'],
- ['stage3','<span class="aki240-smallstage s3">Stage 3</span>','<ul><li>3倍以上</li><li>Crの急性上昇基準を満たし、4.0 mg/dL以上</li><li>腎代替療法の開始</li><li>急性eGFR低下で35未満（18歳未満）</li></ul>','<b>＜0.3</b> mL/kg/h<br>24時間以上<span class="aki240-or">または</span><b>無尿</b><br>12時間以上']
+ ['stage1','<span class="aki240-smallstage s1">Stage 1</span>','1.5〜2倍未満（7日以内）<span class="aki240-or">または</span><span class="ref240-nw">0.3 mg/dL</span>以上の上昇（48時間以内）','<span class="ref240-nw"><b>＜0.5</b> mL/kg/h</span><br>6時間以上<br>12時間未満'],
+ ['stage2','<span class="aki240-smallstage s2">Stage 2</span>','2〜3倍未満','<span class="ref240-nw"><b>＜0.5</b> mL/kg/h</span><br>12時間以上'],
+ ['stage3','<span class="aki240-smallstage s3">Stage 3</span>','<ul><li>3倍以上</li><li>Crの急性上昇基準を満たし、<span class="ref240-nw">4.0 mg/dL</span>以上</li><li>腎代替療法の開始</li><li>急性eGFR低下で35未満<br><small class="ref240-unit">mL/min/1.73 m²</small>（18歳未満）</li></ul>','<span class="ref240-nw"><b>＜0.3</b> mL/kg/h</span><br>24時間以上<span class="aki240-or">または</span><b>無尿</b><br>12時間以上']
  ],'aki240-stage-table');
 }
 function aki240CrTables(){
@@ -1049,7 +1049,7 @@ function aki240CrTables(){
   '<h4>12〜16歳（男女別）</h4>'+ref240Table(head,sex,'aki240-cr-table');
 }
 function aki240Overview(){
- return '<section class="card ref240-card"><h3>AKIの診断・病期</h3><p>急性の腎機能低下を、血清Crの変化と時間尿量から評価する。どちらか一つの基準を満たせばAKIに該当し、該当する最も重い病期を採用する。</p>'+aki240StageTable()+
+ return '<section class="card ref240-card"><h3>AKIの診断・病期</h3><p>急性の腎機能低下を、血清Crの変化と時間尿量から評価する。Crの上昇または尿量低下からAKIを診断し、該当する最も重い病期を採用する。Crの倍率は7日以内の急性変化を評価する。</p>'+aki240StageTable()+
  '<div class="ref240-callout"><b>評価のポイント</b><ul><li>血清Cr：過去の実測値と比較する。単回の高値のみではAKIと判定しない。</li><li>尿量：連続する観察区間で評価する。長時間平均だけでは短い乏尿区間を見逃すことがある。</li><li>eGFR：急性低下が確認された場合のStage 3基準。安定したCKDの低値には適用しない。</li><li>生後28日未満は新生児修正KDIGOで評価する。</li></ul></div></section>'+
  '<section class="card ref240-card"><h3>年齢・性別別 血清Cr基準値</h3><p>日本人小児の酵素法による血清Cr（mg/dL）。2.5〜97.5パーセンタイルを参考範囲とする。</p>'+aki240CrTables()+
  '<div class="ref240-callout"><ul><li>3か月未満と17歳以上はこの表の対象外。</li><li>基準値は年齢・筋肉量などに依存する。中央値を過去のCrの代用として自動入力しない。</li></ul></div></section>'+
